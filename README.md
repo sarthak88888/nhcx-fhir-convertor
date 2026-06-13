@@ -230,7 +230,7 @@ docker-compose up -d --build
 
 ---
 
-## 🏆 Hackathon Highlights
+## Highlights
 
 1. **Zero-header AI mapping** — Upload any CSV; LLM maps headers automatically
 2. **Master Schema** — 50+ field aliases across 6 categories
